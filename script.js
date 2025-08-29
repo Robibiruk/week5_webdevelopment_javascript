@@ -1,6 +1,5 @@
-// ==========================
-// Part 1: Variables & Conditionals
-// ==========================
+// Part 1: Conditional Statements
+
 let age = 20;
 let isStudent = true;
 
@@ -16,9 +15,8 @@ if(isStudent) {
     console.log("No student discount available.");
 }
 
-// ==========================
 // Part 2: Custom Functions
-// ==========================
+
 function greetUser(name) {
     return `Hello, ${name}! Welcome to my fun page.`;
 }
@@ -27,9 +25,8 @@ function addNumbers(a, b) {
     return a + b;
 }
 
-// ==========================
 // Part 3: Loops
-// ==========================
+
 function showNumbers() {
     let output = "";
     for(let i = 1; i <= 5; i++) {
@@ -50,9 +47,8 @@ function populateList() {
     }
 }
 
-// ==========================
 // Part 4: DOM Interactions
-// ==========================
+
 document.getElementById('greetBtn').addEventListener('click', function() {
     const name = document.getElementById('nameInput').value.trim();
     if(name) {
